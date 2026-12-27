@@ -70,3 +70,8 @@
 .rear::after{content:"";flex:none;order:-1;width:46px;height:46px;border:2px solid var(--ink);background:var(--paper)}
 .rear[aria-pressed=true]::after{background:linear-gradient(var(--red),var(--red)) 50%/22px 22px no-repeat var(--paper)}
 @media(max-width:1200px) and (min-width:901px){.top nav{gap:14px;font-size:.86rem}.top>div{gap:18px}}
+/* power button */
+.k.pw,.tag.pw{background:var(--red);color:#fff}.tag.pw{left:90%;top:104%;transform:translate(-70%,-50%);white-space:nowrap}
+.tag.pw::after{left:70%;top:auto;bottom:100%;width:2px;height:min(4.4vw,58px);margin:0 0 0 -1px;background:var(--red)}
+.cells.three.note{border-top:1px solid var(--line)}.keyrow{padding-top:13px;padding-bottom:13px}
+@media(max-width:900px){.tag.pw{top:103%}.tag.pw::after{height:9vw}#keys .dev{padding-bottom:36px}}

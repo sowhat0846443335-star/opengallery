@@ -2,13 +2,13 @@
 (function () {
   var $ = function (q, r) { return (r || document).querySelector(q); }, all = function (q) { return [].slice.call(document.querySelectorAll(q)); };
   var en = function () { return document.documentElement.getAttribute('data-lang') === 'en' ? 1 : 0; };
-  var pics = ['autumn', 'sunset', 'logo'], at = 0, pet = false, chat = false, timers = [], drawing = false, said = null;
+  var pics = ['autumn', 'sunset', 'logo'], at = 0, pet = false, chat = false, off = false, timers = [], drawing = false, said = null;
   var big = $('#demo .big-scr'), pic = $('#demo .big-scr img'), small = $('#demo .small-scr img'), now = $('#now-img'), say = $('#now-say');
   var bots = [$('#demo .small-scr canvas'), $('#now-bot')], MOOD = { pet: 'pet', 'ai-listen': 'listen', 'ai-think': 'think', 'ai-answer': 'answer', 'ai-more': 'more' };
   function screen(lcd, th, e) {
     var m = MOOD[lcd] || ''; bots.forEach(function (c) { c.setAttribute('data-bot', m); c.hidden = !m; }); small.hidden = now.hidden = !!m;
     if (!m) small.src = now.src = 'img/lcd-' + lcd + '.png'; said = [th, e]; say.textContent = said[en()]; }
-  function rest() { if (pet) screen('pet', 'โหมด pet: ตาขยับและตอบสนองเมื่อเขย่ากรอบ', 'Pet mode: the eyes move and react when you shake the frame'); else screen('ready', 'พร้อมใช้งาน', 'Ready'); }
+  function rest() { if (off) screen('off', 'ปิดเครื่องแล้ว รูปบนจอใหญ่ยังอยู่', 'Turned off. The large picture stays on'); else if (pet) screen('pet', 'โหมด pet: ตาขยับและตอบสนองเมื่อเขย่ากรอบ', 'Pet mode: the eyes move and react when you shake the frame'); else screen('ready', 'พร้อมใช้งาน', 'Ready'); }
   function later(ms, f) { timers.push(setTimeout(f, ms)); }
   function clear() { timers.forEach(clearTimeout); timers = []; }
   function turn(step) {
@@ -20,6 +20,13 @@
   function press(key, act) {
     if (drawing) return;
     clear();
+    if (key === 'PWR') {
+      if (act === 'double') { off = true; pet = chat = false; rest(); }
+      else if (off) { off = false; screen('off', 'กำลังเปิดเครื่อง', 'Starting up'); later(1200, rest); }
+      else { rest(); say.textContent = (said = ['เครื่องเปิดอยู่แล้ว กด 2 ครั้งเพื่อปิด', 'It is already on. Press twice to turn it off'])[en()]; }
+      return;
+    }
+    if (off) { screen('off', 'เครื่องปิดอยู่ กดปุ่มสีแดง 1 ครั้งเพื่อเปิด', 'The frame is off. Press the red button once to turn it on'); return; }
     if (act === 'tap') { if (chat) { chat = false; rest(); say.textContent = (said = ['จบการคุยแล้ว', 'The chat has ended'])[en()]; } else turn(key === 'G4' ? -1 : 1); }
     else if (act === 'double') { pet = !pet; chat = false; rest(); }
     else if (key === 'A') { chat = false; screen('listen', 'กำลังฟังคำสั่ง เช่น “วาดรูปแมวใส่หมวกอวกาศ”', 'Listening for a command, such as “draw a cat”'); later(3200, rest); }
