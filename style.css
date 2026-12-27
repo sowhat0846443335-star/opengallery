@@ -169,3 +169,4 @@ summary{padding:14px 18px;font-size:1rem}details p{padding:0 18px 22px}
 .shades i{flex:none;width:24px;height:24px;border-radius:50%;border:1px solid var(--soft)}
 .shades .white{background:#fbfbf9}.shades .black{background:#232327}.shades .red{background:#c0282c}.shades .blue{background:#a5cbe4}
 @media(max-width:900px){.shades{position:relative;left:0;width:100%;bottom:0;height:auto;border-left:0;border-bottom:1px solid var(--line)}.shades button{flex-direction:column;gap:6px;padding:12px 4px;font-size:.86rem}.shades i{width:28px;height:28px}}
+.say .other{margin:8px 0 0}.other a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--ink);text-underline-offset:5px}.other a:hover{background:var(--yellow)}
