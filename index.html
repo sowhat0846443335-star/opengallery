@@ -3,112 +3,139 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>OpenGallery กรอบรูปจิ๋วห้อยกระเป๋า</title>
-<meta name="description" content="กรอบรูปจอกระดาษ 4 สี ขนาด 1.54 นิ้ว ห้อยกระเป๋าได้ รับรูปผ่าน Wi-Fi และกดคุยกับ AI ได้">
+<title>วิธีใช้ OpenGallery</title>
+<meta name="description" content="คู่มือ OpenGallery กรอบรูปจิ๋วห้อยกระเป๋า: ตั้งค่าครั้งแรก ใช้ปุ่ม เพิ่มรูป คุยกับ AI รีเซ็ต และแก้ปัญหา">
 <meta name="theme-color" content="#1c1c20">
 <meta property="og:type" content="website">
-<meta property="og:title" content="OpenGallery กรอบรูปจิ๋วห้อยกระเป๋า">
-<meta property="og:description" content="จอกระดาษ 4 สี ขนาด 1.54 นิ้ว รับรูปผ่าน Wi-Fi กดคุยกับ AI ได้">
+<meta property="og:title" content="วิธีใช้ OpenGallery">
+<meta property="og:description" content="ตั้งค่าครั้งแรก ใช้ปุ่ม เพิ่มรูป คุยกับ AI รีเซ็ต และแก้ปัญหา">
 <meta property="og:image" content="https://sowhat0846443335-star.github.io/opengallery/img/og.jpg">
 <link rel="icon" href="img/icon.png">
-<link rel="stylesheet" href="style.css">
-<script src="lang.js"></script>
+<link rel="stylesheet" href="style.css?7">
+<script src="lang.js?2"></script>
 </head>
 <body>
-<header class="top"><div class="wrap">
-<a class="brand" href="#top">OpenGallery</a>
-<nav><a href="#try"><span lang="th">ลองกด</span><span lang="en">Try it</span></a><a href="#case"><span lang="th">เคส</span><span lang="en">Case</span></a><a href="#start"><span lang="th">เริ่มใช้</span><span lang="en">Set up</span></a><a href="#spec"><span lang="th">สเปก</span><span lang="en">Specs</span></a></nav>
+<header class="top"><div>
+<a class="brand" href="#top"><img src="img/word.webp" width="2304" height="360" alt="OpenGallery"></a>
+<nav><a href="#keys"><span lang="th">ปุ่ม</span><span lang="en">Buttons</span></a><a href="#pictures"><span lang="th">รูป</span><span lang="en">Pictures</span></a><a href="#ai"><span lang="th">คุยกับ AI</span><span lang="en">AI chat</span></a><a href="#reset"><span lang="th">รีเซ็ต</span><span lang="en">Reset</span></a><a href="#case"><span lang="th">เคส</span><span lang="en">Case</span></a><a href="#help"><span lang="th">แก้ปัญหา</span><span lang="en">Help</span></a></nav>
 <button id="lang-btn" type="button">EN</button>
+<a class="btn" href="#start"><span lang="th">เริ่มตั้งค่า</span><span lang="en">Set up</span></a>
 </div></header>
-<main id="top">
-<div class="hero"><div class="wrap">
-<div>
-<h1 lang="th">แกลเลอรี่ของคุณ ห้อยไปกับกระเป๋า</h1><h1 lang="en">Your gallery, clipped to your bag</h1>
-<p class="lead" lang="th">กรอบรูปจอกระดาษ 4 สี ขนาด 1.54 นิ้ว ส่งรูปเข้าเครื่องผ่าน Wi-Fi แตะปุ่มเพื่อเปลี่ยนรูป และกดค้างเพื่อคุยกับ AI</p><p class="lead" lang="en">A 1.54-inch picture frame with a four-colour paper screen. Send it pictures over Wi-Fi, tap to change them, and hold a button to talk to an AI.</p>
-<a class="btn" href="#try"><span lang="th">ลองกดปุ่มดู</span><span lang="en">Try the buttons</span></a>
+<main class="page" id="top"><div class="rules"></div>
+<section class="hero">
+<div class="band"><i class="tick"></i><i class="tick"></i><i class="tick"></i><i class="tick"></i><div class="belt" aria-hidden="true"><img src="img/word.webp" width="2304" height="360" alt=""><img src="img/word.webp" width="2304" height="360" alt=""><img src="img/word.webp" width="2304" height="360" alt=""><img src="img/word.webp" width="2304" height="360" alt=""></div></div>
+<div class="spin" id="spin"><canvas width="560" height="960" role="img" aria-label="OpenGallery หมุนให้เห็นรอบตัว / The OpenGallery frame turning around"></canvas></div>
+<div class="shades" role="group" aria-label="สีเคส / Case colour"><button type="button" data-pick="white" aria-pressed="true"><i class="white"></i><span lang="th">ขาว</span><span lang="en">White</span></button><button type="button" data-pick="black" aria-pressed="false"><i class="black"></i><span lang="th">ดำ</span><span lang="en">Black</span></button><button type="button" data-pick="red" aria-pressed="false"><i class="red"></i><span lang="th">แดง</span><span lang="en">Red</span></button><button type="button" data-pick="blue" aria-pressed="false"><i class="blue"></i><span lang="th">ฟ้าพาสเทล</span><span lang="en">Pastel blue</span></button></div>
+<div class="row lower">
+<div class="cell say">
+<h1 lang="th">วิธีใช้ OpenGallery</h1><h1 lang="en">How to use OpenGallery</h1>
+<p lang="th">กรอบรูปจอกระดาษ 4 สี มีสองปุ่ม เริ่มจากต่อ Wi-Fi แล้วจับคู่กับแกลเลอรี่ของคุณ</p><p lang="en">A four-colour paper picture frame with two buttons. Start by joining your Wi-Fi, then pair it with your gallery.</p>
+<a class="btn" href="#start"><span lang="th">ตั้งค่าครั้งแรก</span><span lang="en">First-time setup</span></a>
 </div>
-<img src="img/hero.webp" width="464" height="1092" alt="OpenGallery สีขาว ห้อยด้วยตะขอสีแดง บนจอเป็นรูปพระอาทิตย์ตก / White OpenGallery frame on a red clip, showing a sunset">
+<div class="cell pic"><figure class="br"><img id="pic-img" src="img/screen-sunset.png" width="400" height="400" alt=""></figure>
+<div class="ctrls"><div class="pick"><span lang="th">เปลี่ยนรูปบนจอ</span><span lang="en">Change the picture</span><button id="prev" type="button" aria-label="รูปก่อนหน้า / Previous picture">‹</button><button id="next" type="button" aria-label="รูปถัดไป / Next picture">›</button></div></div></div>
+</div>
+<div class="row facts"><div><i class="dot y" aria-hidden="true"></i><span><b><span lang="th">แตะ</span><span lang="en">Tap</span></b><span lang="th">รูปถัดไป</span><span lang="en">Next picture</span></span></div><div><i class="dot y" aria-hidden="true"></i><span><b><span lang="th">กดค้าง</span><span lang="en">Hold</span></b><span lang="th">สั่งด้วยเสียง</span><span lang="en">Voice command</span></span></div><div><i class="dot r" aria-hidden="true"></i><span><b><span lang="th">กดค้าง</span><span lang="en">Hold</span></b><span lang="th">คุยกับ AI</span><span lang="en">Talk to the AI</span></span></div><div><i class="dot y" aria-hidden="true"></i><span><b><span lang="th">แตะ 3 ครั้ง</span><span lang="en">Tap 3 times</span></b><span lang="th">เปลี่ยน Wi-Fi</span><span lang="en">Change Wi-Fi</span></span></div></div>
+</section>
+
+<section id="start"><div class="row"><div class="title"><h2 lang="th">ตั้งค่าครั้งแรก</h2><h2 lang="en">First-time setup</h2></div><div class="intro"><p lang="th">ทำครั้งเดียว เตรียมมือถือและรหัส Wi-Fi บ้านไว้ เครื่องใช้ได้กับ Wi-Fi 2.4 GHz</p><p lang="en">You do this once. Have your phone and your home Wi-Fi password ready. The frame uses 2.4 GHz Wi-Fi.</p></div></div>
+
+<ol class="row cells steps">
+<li><span class="n">1</span><div><h3 lang="th">ปลุกเครื่อง</h3><h3 lang="en">Wake the frame</h3><p lang="th">แตะปุ่มเหลือง 1 ครั้ง แล้วรอราว 20 วินาที จอจะขึ้นหน้า "ตั้งค่ากรอบนี้"</p><p lang="en">Tap the yellow button once and wait about 20 seconds for the setup screen.</p></div></li>
+<li><span class="n">2</span><div><h3 lang="th">ต่อ Wi-Fi</h3><h3 lang="en">Join your Wi-Fi</h3><p lang="th">บนมือถือ ต่อ Wi-Fi ที่ชื่อขึ้นต้นด้วย MyFrame เปิดที่อยู่ที่เขียนบนจอ เลือก Wi-Fi บ้าน แล้วใส่รหัสผ่าน</p><p lang="en">On your phone, join the network whose name starts with MyFrame, open the address shown on the screen, pick your home Wi-Fi and enter its password.</p></div></li>
+<li><span class="n">3</span><div><h3 lang="th">จับคู่</h3><h3 lang="en">Pair it</h3><p lang="th">สแกน QR บนจอ หรือพิมพ์รหัสบนจอในหน้าเจ้าของ OpenGallery</p><p lang="en">Scan the QR on the screen, or type its code on your OpenGallery owner page.</p></div></li>
+<li><span class="n">4</span><div><h3 lang="th">เพิ่มรูปแรก</h3><h3 lang="en">Add your first picture</h3><p lang="th">เพิ่มรูปในแกลเลอรี่ แล้วแตะปุ่มเหลือง รูปใหม่จะขึ้นหลังเครื่องซิงก์เสร็จ</p><p lang="en">Add a picture to your gallery, then tap the yellow button. It appears once the frame has synced.</p></div></li>
+</ol></section>
+
+<section class="try" id="keys"><div class="row">
+<div class="dev"><div class="device"><img data-shot="front" src="seq/white/front.webp" width="900" height="1000" alt=""><div class="scr" id="scr"><img id="scr-img" src="img/screen-sunset.png" width="400" height="400" alt="ภาพตัวอย่าง พระอาทิตย์ตกหลังภูเขา"></div></div></div>
+<div class="ctl">
+<h2 lang="th">ปุ่มทั้งสอง</h2><h2 lang="en">The two buttons</h2>
+<p lang="th">ปุ่มอยู่ด้านขวาของเครื่อง ลองกดที่นี่เพื่อดูผลบนจอ</p><p lang="en">They are on the right side of the frame. Press them here to see what the screen does.</p>
+<button class="key" id="k-boot" type="button"><i></i><span><b><span lang="th">ปุ่มเหลือง (BOOT)</span><span lang="en">Yellow (BOOT)</span></b><span lang="th">แตะ: รูปถัดไป</span><span lang="en">Tap: next picture</span></span></button>
+<button class="key pwr" id="k-pwr" type="button"><i></i><span><b><span lang="th">ปุ่มแดง (PWR)</span><span lang="en">Red (PWR)</span></b><span lang="th">กดค้าง: คุยกับ AI</span><span lang="en">Hold: talk to the AI</span></span></button>
+<p class="fine"><span lang="th">บนเครื่องจริง จอกระดาษใช้เวลาวาดรูปใหม่ราว 20 วินาที ที่นี่เร่งให้เร็วขึ้น</span><span lang="en">On the real frame the paper screen takes about 20 seconds to draw a new picture. This demo is sped up.</span></p>
+<p id="scr-say" class="vh" aria-live="polite"></p>
 </div></div>
+<table class="keys-t"><thead class="vh"><tr><th><span lang="th">กดอย่างไร</span><span lang="en">What you press</span></th><td><span lang="th">เกิดอะไรขึ้น</span><span lang="en">What happens</span></td></tr></thead><tbody>
+<tr><th><i class="dot y" aria-hidden="true"></i><span lang="th">แตะ 1 ครั้ง</span><span lang="en">Tap once</span></th><td><span lang="th">ปลุกเครื่องและเปลี่ยนเป็นรูปถัดไป</span><span lang="en">Wakes the frame and shows the next picture</span></td></tr>
+<tr><th><i class="dot y" aria-hidden="true"></i><span lang="th">กดค้างเกิน 1 วินาที</span><span lang="en">Hold for over 1 second</span></th><td><span lang="th">สั่งด้วยเสียง เช่น บอกให้เปลี่ยนรูป แล้วปล่อยเมื่อพูดจบ</span><span lang="en">Gives a voice command, such as changing the picture. Let go when you finish.</span></td></tr>
+<tr><th><i class="dot y" aria-hidden="true"></i><span lang="th">แตะ 3 ครั้งติดกัน</span><span lang="en">Tap 3 times quickly</span></th><td><span lang="th">เปลี่ยน Wi-Fi เครื่องจะถามยืนยันก่อน</span><span lang="en">Changes the Wi-Fi. The frame asks you to confirm first.</span></td></tr>
+<tr><th><i class="dot y" aria-hidden="true"></i><span lang="th">แตะ 2 ครั้ง แล้วกดค้าง 10 วินาที</span><span lang="en">Tap twice, then hold 10 seconds</span></th><td><span lang="th">รีเซ็ตโรงงาน เครื่องจะถามยืนยันก่อน</span><span lang="en">Factory reset. The frame asks you to confirm first.</span></td></tr>
+<tr><th><i class="dot r" aria-hidden="true"></i><span lang="th">กดค้าง</span><span lang="en">Hold</span></th><td><span lang="th">คุยกับ AI พูดหลังได้ยินเสียงเตือน แล้วปล่อยเพื่อส่ง</span><span lang="en">Talks to the AI. Speak after the tone, then let go to send.</span></td></tr>
+<tr><th><i class="dot r" aria-hidden="true"></i><span lang="th">กดสั้นระหว่างคุย</span><span lang="en">Short press during a chat</span></th><td><span lang="th">จบการคุย</span><span lang="en">Ends the chat</span></td></tr>
+</tbody></table>
+</section>
 
-<section class="try" id="try"><div class="wrap">
-<div class="device"><img src="img/front.webp" width="900" height="1000" alt=""><div class="scr" id="scr"><img id="scr-img" src="img/screen-sunset.png" width="400" height="400" alt="ภาพตัวอย่าง พระอาทิตย์ตกหลังภูเขา"></div></div>
-<div>
-<h2 lang="th">สองปุ่ม ใช้ได้ทั้งเครื่อง</h2><h2 lang="en">Two buttons run the whole thing</h2>
-<p class="sub" lang="th">แตะปุ่มเหลืองเพื่อดูรูปถัดไป กดปุ่มแดงค้างเพื่อคุยกับ AI ลองกดได้เลย</p><p class="sub" lang="en">Tap the yellow button for the next picture. Hold the red one to talk to the AI. Go ahead, press them.</p>
-<div class="keys">
-<button class="key" id="k-boot" type="button"><i></i><span><b>BOOT</b><span lang="th">รูปถัดไป</span><span lang="en">Next picture</span></span></button>
-<button class="key pwr" id="k-pwr" type="button"><i></i><span><b>PWR</b><span lang="th">คุยกับ AI</span><span lang="en">Talk to the AI</span></span></button>
-</div>
-<p class="fine" lang="th">บนเครื่องจริง จอกระดาษใช้เวลาวาดรูปใหม่ราว 20 วินาที ที่นี่เร่งให้เร็วขึ้น</p><p class="fine" lang="en">On the real frame the paper screen takes about 20 seconds to draw a new picture. This demo is sped up.</p>
-<p id="scr-say" class="fine" aria-live="polite"></p>
-</div></div></section>
+<section id="pictures"><div class="row"><div class="title"><h2 lang="th">เพิ่มและเปลี่ยนรูป</h2><h2 lang="en">Add and change pictures</h2></div><div class="intro"><p lang="th">เลือกรูปที่ตัวแบบอยู่กลางภาพและสีตัดกันชัด จะดูดีที่สุดบนจอ 4 สี</p><p lang="en">Pictures with the subject in the middle and strong contrast look best in four inks.</p></div></div>
 
-<section><div class="wrap">
-<h2 lang="th">ดูเหมือนภาพพิมพ์ ไม่เหมือนหน้าจอ</h2><h2 lang="en">Looks like print, not like a screen</h2>
-<p class="sub" lang="th">จอไม่มีไฟส่องหลัง รูปอยู่บนจอได้แม้เครื่องหลับ และทุกรูปวาดด้วยหมึกเพียง 4 สี</p><p class="sub" lang="en">There is no backlight, the picture stays up while the frame sleeps, and every picture is drawn with just four inks.</p>
-<div class="feat">
-<div><h3 lang="th">รูปเต็มจอ</h3><h3 lang="en">Full-screen pictures</h3><p lang="th">เครื่องตัดรูปให้พอดีจอสี่เหลี่ยม แล้วแปลงเป็นจุดสี 4 สีเอง</p><p lang="en">The frame crops each picture to the square screen and turns it into dots of the four inks.</p></div>
-<div><h3 lang="th">รูปมาทาง Wi-Fi</h3><h3 lang="en">Pictures over Wi-Fi</h3><p lang="th">เพิ่มรูปในแกลเลอรี่ OpenGallery แล้วเครื่องดึงมาให้ตอนตื่น</p><p lang="en">Add pictures to your OpenGallery gallery and the frame fetches them when it wakes.</p></div>
-<div><h3 lang="th">เก็บรูปไว้ในเครื่อง</h3><h3 lang="en">Keeps its own copies</h3><p lang="th">รูปเก็บใน microSD จึงเปลี่ยนรูปที่มีอยู่แล้วได้โดยไม่ต้องรอเน็ต</p><p lang="en">Pictures are kept on a microSD card, so changing between them does not wait for the internet.</p></div>
-<div><h3 lang="th">คุยกับ AI ได้</h3><h3 lang="en">Talks back</h3><p lang="th">กดค้าง ถาม แล้วปล่อย คำตอบออกทางลำโพงในตัว ถามต่อได้เรื่อยๆ</p><p lang="en">Hold, ask, let go. The answer comes from the built-in speaker, and you can keep asking.</p></div>
-<div><h3 lang="th">สั่งด้วยเสียง</h3><h3 lang="en">Voice commands</h3><p lang="th">กดปุ่มเหลืองค้าง แล้วบอกให้เปลี่ยนรูป</p><p lang="en">Hold the yellow button and tell it to change the picture.</p></div>
-<div><h3 lang="th">เปลี่ยนเจ้าของได้</h3><h3 lang="en">Ready for a new owner</h3><p lang="th">รีเซ็ตแล้วเครื่องลบ Wi-Fi การจับคู่ และรูปในการ์ด ก่อนกลับไปหน้าโลโก้</p><p lang="en">A factory reset clears the Wi-Fi, the pairing and the pictures on the card, then returns to the logo.</p></div>
-</div>
-<div class="inks" role="img" aria-label="ดำ ขาว เหลือง แดง / black, white, yellow, red"><span></span><span></span><span></span><span></span></div>
+<div class="row cells three">
+<div><h3 lang="th">เพิ่มรูป</h3><h3 lang="en">Add a picture</h3><ol class="do"><li><span lang="th">เปิดหน้าเจ้าของ OpenGallery</span><span lang="en">Open your OpenGallery owner page</span></li><li><span lang="th">เพิ่มรูปในแกลเลอรี่</span><span lang="en">Add the picture to the gallery</span></li><li><span lang="th">แตะปุ่มเหลืองให้เครื่องตื่นมาซิงก์</span><span lang="en">Tap the yellow button so the frame wakes and syncs</span></li></ol></div>
+<div><h3 lang="th">เปลี่ยนรูป</h3><h3 lang="en">Change the picture</h3><ol class="do"><li><span lang="th">แตะปุ่มเหลือง หรือกดค้างแล้วพูดว่าเปลี่ยนรูป</span><span lang="en">Tap the yellow button, or hold it and ask for another picture</span></li><li><span lang="th">ไฟเขียวติดระหว่างที่จอกำลังวาด</span><span lang="en">The green light is on while the screen draws</span></li><li><span lang="th">รอราว 20 วินาทีก่อนกดอีกครั้ง</span><span lang="en">Wait about 20 seconds before pressing again</span></li></ol></div>
+<div><h3 lang="th">สิ่งที่เครื่องทำให้เอง</h3><h3 lang="en">What the frame does for you</h3><p lang="th">ตัดรูปให้เต็มจอสี่เหลี่ยม แปลงเป็นหมึก 4 สี และเก็บรูปไว้ใน microSD จึงเปลี่ยนรูปเดิมได้แม้ไม่มีเน็ต</p><p lang="en">It crops the picture to fill the square screen, turns it into four inks, and keeps a copy on the microSD card, so you can change between saved pictures offline.</p></div>
 </div></section>
 
-<section class="case" id="case"><div class="wrap">
-<div>
-<h2 lang="th">เคสที่ทำมาให้พกออกไปข้างนอก</h2><h2 lang="en">A case made for going out</h2>
-<p class="sub" lang="th">เคสสองชิ้นสวมทับตัวเครื่อง ขอบรอบจอยกสูงกว่าหน้าจอ และมีหูในตัวสำหรับเกี่ยวตะขอ</p><p class="sub" lang="en">Two shells close around the frame. The rim stands higher than the screen, and the loop for the clip is part of the case.</p>
-<ul>
-<li><span lang="th">ฝาหลังล็อกด้วยเขี้ยว ไม่ใช้สกรู</span><span lang="en">The back snaps on with no screws</span></li>
-<li><span lang="th">ปุ่มเหลืองมีขีดนูน ปุ่มแดงมีรูปเปิดปิด แยกได้ด้วยนิ้ว</span><span lang="en">Ridges on the yellow button and a power mark on the red one, so your fingers can tell them apart</span></li>
-<li><span lang="th">เสียบชาร์จ USB-C และได้ยินเสียงลำโพงโดยไม่ต้องถอดเคส</span><span lang="en">Charge over USB-C and hear the speaker with the case on</span></li>
-<li><span lang="th">พิมพ์ 3 มิติด้วย PETG สีขาว</span><span lang="en">3D printed in white PETG</span></li>
-</ul></div>
-<img src="img/open.webp" width="788" height="976" loading="lazy" alt="เคสสองชิ้นเปิดออก เห็นปุ่มเหลืองและแดง / The two-part case open, with its yellow and red buttons">
+<section class="ai" id="ai"><div class="row"><div class="title"><h2 lang="th">คุยกับ AI</h2><h2 lang="en">Talk to the AI</h2></div><div class="intro"><p lang="th">ใช้ได้หลังต่อ Wi-Fi และจับคู่แล้ว ครั้งแรกต้องผูกเครื่องกับ xiaozhi.me ก่อน</p><p lang="en">Works once the frame is on Wi-Fi and paired. The first time, you link it to xiaozhi.me.</p></div></div>
+
+<ol class="row cells steps">
+<li><span class="n">1</span><div><h3 lang="th">ขอรหัส</h3><h3 lang="en">Get a code</h3><p lang="th">กดปุ่มแดงค้าง รอราว 20 วินาที จอจะขึ้น QR และรหัส 6 หลัก</p><p lang="en">Hold the red button and wait about 20 seconds for a QR and a 6-digit code.</p></div></li>
+<li><span class="n">2</span><div><h3 lang="th">ผูกเครื่อง</h3><h3 lang="en">Link the frame</h3><p lang="th">สแกน QR ล็อกอิน xiaozhi.me กด Add device แล้วใส่รหัสภายใน 5 นาที</p><p lang="en">Scan the QR, sign in to xiaozhi.me, press Add device and enter the code within 5 minutes.</p></div></li>
+<li><span class="n">3</span><div><h3 lang="th">ถาม</h3><h3 lang="en">Ask</h3><p lang="th">เมื่อจอขึ้น "กดค้างเพื่อคุยต่อ" กดปุ่มแดงค้าง พูดหลังเสียงเตือนได้นานสุด 20 วินาที แล้วปล่อย</p><p lang="en">When the screen says to hold, hold the red button, speak after the tone for up to 20 seconds, then let go.</p></div></li>
+<li><span class="n">4</span><div><h3 lang="th">คุยต่อหรือจบ</h3><h3 lang="en">Go on or finish</h3><p lang="th">กดค้างเพื่อถามต่อ หรือกดสั้นเพื่อจบ ถ้าเงียบ 20 วินาที เครื่องจะจบให้เอง</p><p lang="en">Hold again to keep talking, or press briefly to end. It ends by itself after 20 quiet seconds.</p></div></li>
+</ol></section>
+
+<section id="reset"><div class="row"><div class="title"><h2 lang="th">เปลี่ยน Wi-Fi หรือรีเซ็ต</h2><h2 lang="en">Change Wi-Fi or reset</h2></div><div class="intro"><p lang="th">ทั้งสองแบบต้องยืนยันก่อน ถ้าเปลี่ยนใจ ไม่ต้องกดอะไร รอ 5 วินาทีเครื่องจะยกเลิกเอง</p><p lang="en">Both ask you to confirm. If you change your mind, do nothing: it cancels after 5 seconds.</p></div></div>
+
+<div class="row cells two">
+<div><h3 lang="th">เปลี่ยน Wi-Fi</h3><h3 lang="en">Change Wi-Fi</h3><ol class="do"><li><span lang="th">แตะปุ่มเหลือง 3 ครั้งติดกัน</span><span lang="en">Tap the yellow button 3 times quickly</span></li><li><span lang="th">ฟังเสียงถามให้จบ</span><span lang="en">Listen until the question ends</span></li><li><span lang="th">แตะ 1 ครั้งภายใน 5 วินาทีเพื่อยืนยัน</span><span lang="en">Tap once within 5 seconds to confirm</span></li><li><span lang="th">ตั้งค่า Wi-Fi ใหม่เหมือนครั้งแรก</span><span lang="en">Set up the Wi-Fi again as you did the first time</span></li></ol><p lang="th">รูปและการจับคู่ยังอยู่</p><p lang="en">Your pictures and pairing stay.</p></div>
+<div class="wide"><h3 lang="th">รีเซ็ตโรงงาน</h3><h3 lang="en">Factory reset</h3><ol class="do"><li><span lang="th">แตะปุ่มเหลือง 2 ครั้ง แล้วกดค้าง 10 วินาที</span><span lang="en">Tap the yellow button twice, then hold for 10 seconds</span></li><li><span lang="th">ปล่อยเมื่อจอบอกให้ปล่อย แล้วฟังให้จบ</span><span lang="en">Let go when the screen tells you, and listen to the end</span></li><li><span lang="th">แตะ 1 ครั้งภายใน 5 วินาทีเพื่อยืนยัน</span><span lang="en">Tap once within 5 seconds to confirm</span></li><li><span lang="th">จอขึ้นโลโก้ แปลว่าเสร็จแล้ว</span><span lang="en">The logo means it is done</span></li></ol><p lang="th">ลบ Wi-Fi การจับคู่ รูปในการ์ด และการผูกกับ AI ถ้าจะให้คนอื่นใช้ต่อ ให้ลบเครื่องออกจาก xiaozhi.me ด้วย และเช็กแกลเลอรี่ออนไลน์ เพราะรูปอาจยังอยู่ถ้าเครื่องไม่ได้ต่อเน็ตตอนรีเซ็ต</p><p lang="en">Erases the Wi-Fi, pairing, pictures on the card and the AI link. Before giving the frame away, also remove it from xiaozhi.me and check your online gallery: pictures may remain there if the frame was offline during the reset.</p></div>
 </div></section>
 
-<section class="start" id="start"><div class="wrap">
-<h2 lang="th">ตั้งค่าครั้งแรก</h2><h2 lang="en">First-time setup</h2>
-<ol>
-<li><h3 lang="th">แตะปุ่มเหลือง</h3><h3 lang="en">Tap the yellow button</h3><p lang="th">เครื่องตื่นและเปิดหน้าตั้งค่า</p><p lang="en">The frame wakes and opens its setup page.</p></li>
-<li><h3 lang="th">ต่อ Wi-Fi</h3><h3 lang="en">Join your Wi-Fi</h3><p lang="th">ใช้มือถือต่อ Wi-Fi ชื่อ MyFrame แล้วเลือก Wi-Fi บ้าน (2.4 GHz)</p><p lang="en">On your phone, join the MyFrame network and pick your home Wi-Fi (2.4 GHz).</p></li>
-<li><h3 lang="th">จับคู่</h3><h3 lang="en">Pair it</h3><p lang="th">สแกน QR หรือพิมพ์รหัสบนจอในหน้าเจ้าของ OpenGallery</p><p lang="en">Scan the QR on the screen, or type its code on your OpenGallery owner page.</p></li>
-<li><h3 lang="th">เพิ่มรูป</h3><h3 lang="en">Add pictures</h3><p lang="th">รูปจะขึ้นบนเครื่องเมื่อซิงก์เสร็จ</p><p lang="en">They appear on the frame once it has synced.</p></li>
-</ol></div></section>
+<section class="apart" id="case"><div class="stick">
+<h2 lang="th">ถอดและใส่เคส</h2><h2 lang="en">Take the case off and on</h2>
+<canvas width="1100" height="860" role="img" aria-label="เคสแยกชิ้น ฝาหน้า ตัวเครื่อง ฝาหลัง ปุ่ม และตะขอ / The case taken apart: front, frame, back, buttons and clip"></canvas>
+<ul class="parts">
+<li><b><span lang="th">1. ปลดตะขอ</span><span lang="en">1. Unhook the clip</span></b><p lang="th">เอาตะขอออกจากหูก่อนเปิดเคส</p><p lang="en">Take the clip off the loop before opening the case.</p></li>
+<li><b><span lang="th">2. เปิดฝาหลัง</span><span lang="en">2. Open the back</span></b><p lang="th">ใช้เล็บหรือเหรียญแงะที่ร่องด้านข้าง ไม่มีสกรู</p><p lang="en">Pry at the notch on the side with a fingernail or a coin. There are no screws.</p></li>
+<li><b><span lang="th">3. ดึงเครื่องออก</span><span lang="en">3. Slide the frame out</span></b><p lang="th">ดึงไปทางด้านหลัง ช่อง microSD อยู่ด้านข้างเครื่อง</p><p lang="en">Pull it out through the back. The microSD slot is on its side.</p></li>
+<li><b><span lang="th">4. เก็บปุ่มไว้</span><span lang="en">4. Mind the buttons</span></b><p lang="th">ปุ่มหลุดออกมาได้ ตอนใส่กลับ เหลืองอยู่บน แดงอยู่ล่าง</p><p lang="en">The caps can fall out. When you put them back, yellow goes above red.</p></li>
+</ul>
+<div class="bar"><i></i></div>
+</div></section>
 
-<section id="spec"><div class="wrap spec">
-<div><h2 lang="th">สเปก</h2><h2 lang="en">Specs</h2><img src="img/back.webp" width="441" height="993" loading="lazy" style="max-height:420px;width:auto" alt="ด้านหลังเคส / Back of the case"></div>
-<div><table><tbody>
+<section class="faq" id="help"><div class="row"><div class="title"><h2 lang="th">แก้ปัญหา</h2><h2 lang="en">Help</h2></div><div class="intro"><p lang="th">เลือกอาการที่ตรงกับเครื่องของคุณ</p><p lang="en">Pick what matches your frame.</p></div></div>
+
+<details><summary><span lang="th">กดแล้วจอไม่เปลี่ยนทันที</span><span lang="en">The screen does not change right away</span></summary><p lang="th">จอกระดาษใช้เวลาวาดราว 20 วินาที และอาจกะพริบหลายครั้งระหว่างนั้น ดูไฟเขียว ถ้ายังติดอยู่แปลว่ากำลังวาด</p><p lang="en">The paper screen takes about 20 seconds to draw and may flash several times. If the green light is on, it is still drawing.</p></details>
+<details><summary><span lang="th">ไม่เจอ Wi-Fi ชื่อ MyFrame</span><span lang="en">I cannot find the MyFrame network</span></summary><p lang="th">แตะปุ่มเหลืองเพื่อปลุกเครื่อง แล้วรอจนจอขึ้นหน้าตั้งค่า หน้านี้เปิดอยู่ราว 10 นาที ถ้าเครื่องหลับไปแล้วให้แตะใหม่</p><p lang="en">Tap the yellow button and wait for the setup screen. It stays open for about 10 minutes. If the frame has gone back to sleep, tap again.</p></details>
+<details><summary><span lang="th">ต่อ Wi-Fi บ้านไม่ได้</span><span lang="en">It will not join my home Wi-Fi</span></summary><p lang="th">เช็กรหัสผ่าน และเลือกเครือข่าย 2.4 GHz เครื่องใช้ 5 GHz ไม่ได้</p><p lang="en">Check the password and choose a 2.4 GHz network. The frame cannot use 5 GHz.</p></details>
+<details><summary><span lang="th">แตะ 3 ครั้งแล้วกลายเป็นเปลี่ยนรูป</span><span lang="en">Three taps only change the picture</span></summary><p lang="th">แตะให้เร็วขึ้น เว้นระหว่างครั้งไม่เกินครึ่งวินาที</p><p lang="en">Tap faster, with less than half a second between taps.</p></details>
+<details><summary><span lang="th">กดปุ่มแดงแล้วไม่ขึ้นรหัส 6 หลัก</span><span lang="en">The red button does not show a code</span></summary><p lang="th">เครื่องต้องต่อ Wi-Fi และจับคู่กับ OpenGallery ก่อน กดค้างแล้วรอราว 20 วินาที อย่ากดปุ่มเหลืองระหว่างรอ เพราะจะยกเลิก ถ้าเคยผูกแล้ว เครื่องจะเข้าหน้าคุยเลยโดยไม่ขึ้นรหัส</p><p lang="en">The frame must be on Wi-Fi and paired with OpenGallery first. Hold, then wait about 20 seconds. Do not press the yellow button while waiting, as that cancels. If it is already linked, it goes straight to the chat with no code.</p></details>
+<details><summary><span lang="th">จอขึ้นว่าการ์ด SD ยังไม่พร้อม</span><span lang="en">The screen says the SD card is not ready</span></summary><p lang="th">เช็กว่าใส่การ์ด microSD แล้วและเสียบสุด จากนั้นแตะปุ่มเหลืองอีกครั้ง</p><p lang="en">Check that a microSD card is in and pushed all the way, then tap the yellow button again.</p></details>
+<details><summary><span lang="th">ไฟแต่ละสีหมายถึงอะไร</span><span lang="en">What do the lights mean?</span></summary><p lang="th">ไฟเขียวติดตอนจอกำลังวาดหรือเครื่องกำลังฟัง ไฟแดงเป็นไฟชาร์จ</p><p lang="en">Green means the screen is drawing or the frame is listening. Red is the charging light.</p></details>
+<details><summary><span lang="th">ใช้โดยไม่มีเน็ตได้ไหม</span><span lang="en">Does it work offline?</span></summary><p lang="th">ดูและเปลี่ยนรูปที่อยู่ในการ์ดได้ ส่วนการรับรูปใหม่ คำสั่งเสียง และการคุยกับ AI ต้องใช้ Wi-Fi</p><p lang="en">You can view and change the pictures already on the card. New pictures, voice commands and the AI chat need Wi-Fi.</p></details>
+<details><summary><span lang="th">เสียงที่พูดถูกส่งไปไหน</span><span lang="en">Where does my voice go?</span></summary><p lang="th">เสียงตอนกดปุ่มแดงค้างส่งไปที่ xiaozhi.me ซึ่งเป็นบริการภายนอก ส่วนคำสั่งเสียงจากปุ่มเหลืองส่งไปที่เซิร์ฟเวอร์ OpenGallery เครื่องส่งเสียงเฉพาะตอนที่คุณกดค้าง</p><p lang="en">What you say while holding the red button goes to xiaozhi.me, a third-party service. Voice commands from the yellow button go to the OpenGallery server. The frame only sends sound while you hold a button.</p></details>
+<details><summary><span lang="th">โดนน้ำได้ไหม</span><span lang="en">Can it get wet?</span></summary><p lang="th">ไม่ได้ เคสมีช่องสำหรับ USB-C ไมค์ และลำโพง</p><p lang="en">No. The case has openings for USB-C, the microphone and the speaker.</p></details>
+</section>
+
+<section class="spec" id="spec"><div class="row"><div class="title"><h2 lang="th">ข้อมูลเครื่อง</h2><h2 lang="en">About the frame</h2></div></div>
+<div class="row" style="border-top:1px solid var(--line)"><div class="pics"><img data-shot="back" src="seq/white/back.webp" width="441" height="993" loading="lazy" alt="ด้านหลังเคส / Back of the case"></div>
+<div class="tab"><table data-spec><tbody>
 <tr><th><span lang="th">จอ</span><span lang="en">Screen</span></th><td><span lang="th">จอกระดาษ 1.54 นิ้ว 200 × 200 จุด ดำ ขาว เหลือง แดง</span><span lang="en">1.54-inch e-paper, 200 × 200, black, white, yellow and red</span></td></tr>
 <tr><th><span lang="th">ขนาดเคส</span><span lang="en">Case size</span></th><td><span lang="th">ราว 46 × 73 × 23 มม. รวมหู ไม่รวมปุ่มและตะขอ</span><span lang="en">About 46 × 73 × 23 mm with the loop, without buttons or clip</span></td></tr>
+<tr><th><span lang="th">สีเคส</span><span lang="en">Case colours</span></th><td><span lang="th">ขาว ดำ แดง ฟ้าพาสเทล ปุ่มเหลืองและแดงทุกสี</span><span lang="en">White, black, red or pastel blue, all with yellow and red buttons</span></td></tr>
 <tr><th><span lang="th">เสียง</span><span lang="en">Sound</span></th><td><span lang="th">ลำโพงและไมค์ในตัว</span><span lang="en">Built-in speaker and microphone</span></td></tr>
 <tr><th><span lang="th">เชื่อมต่อ</span><span lang="en">Wireless</span></th><td>Wi-Fi 2.4 GHz</td></tr>
 <tr><th><span lang="th">ที่เก็บรูป</span><span lang="en">Storage</span></th><td>microSD</td></tr>
 <tr><th><span lang="th">ไฟ</span><span lang="en">Power</span></th><td><span lang="th">แบตเตอรี่ในตัว ชาร์จ USB-C</span><span lang="en">Built-in battery, charges over USB-C</span></td></tr>
 <tr><th><span lang="th">ภาษาบนจอ</span><span lang="en">Languages</span></th><td><span lang="th">ไทยและอังกฤษ</span><span lang="en">Thai and English</span></td></tr>
 </tbody></table>
-<p class="fine" lang="th">ภาพสินค้าเป็นภาพเรนเดอร์จากแบบ 3 มิติ รูปบนจอเป็นภาพตัวอย่าง สีจริงบนจอกระดาษอาจเข้มหรือหม่นกว่านี้</p><p class="fine" lang="en">Product images are renders of the 3D design, and the pictures on the screen are samples. Real ink colours may look darker or duller.</p></div>
-</div></section>
+<p lang="th">ยังไม่ได้ทดสอบว่าแบตเตอรี่อยู่ได้นานแค่ไหน ภาพเครื่องในหน้านี้เรนเดอร์จากแบบ 3 มิติ สีจริงบนจอกระดาษอาจเข้มหรือหม่นกว่านี้</p><p lang="en">Battery life has not been tested yet. Images of the frame are renders of the 3D design, and real ink colours may look darker or duller.</p></div></div></section>
 
-<section class="know"><div class="wrap">
-<h2 lang="th">ควรรู้ก่อนใช้</h2><h2 lang="en">Good to know</h2>
-<dl>
-<div><dt lang="th">AI ใช้บริการของใคร</dt><dt lang="en">Who runs the AI?</dt><dd lang="th">ใช้บริการ xiaozhi.me ครั้งแรกต้องล็อกอินที่นั่นแล้วกรอกรหัสจากจอ เสียงที่พูดระหว่างกดปุ่มแดงค้างจะถูกส่งไปที่บริการนี้ ส่วนคำสั่งเสียงจากปุ่มเหลืองส่งไปที่เซิร์ฟเวอร์ OpenGallery</dd><dd lang="en">The xiaozhi.me service. The first time, you sign in there and enter the code from the screen. What you say while holding the red button is sent to that service. Voice commands from the yellow button go to the OpenGallery server.</dd></div>
-<div><dt lang="th">ใช้โดยไม่มีเน็ตได้ไหม</dt><dt lang="en">Does it work offline?</dt><dd lang="th">ดูและเปลี่ยนรูปที่อยู่ในการ์ดได้ ส่วนการรับรูปใหม่ คำสั่งเสียง และการคุยกับ AI ต้องใช้ Wi-Fi</dd><dd lang="en">You can view and change the pictures already on the card. New pictures, voice commands and the AI chat need Wi-Fi.</dd></div>
-<div><dt lang="th">แบตอยู่ได้นานแค่ไหน</dt><dt lang="en">How long does the battery last?</dt><dd lang="th">ยังไม่ได้ทดสอบ เราจะลงตัวเลขเมื่อวัดจากเครื่องจริงแล้ว</dd><dd lang="en">We have not tested it yet. We will post a figure once we have measured it on a real frame.</dd></div>
-<div><dt lang="th">กันน้ำไหม</dt><dt lang="en">Is it waterproof?</dt><dd lang="th">ไม่กันน้ำ เคสมีช่องสำหรับ USB-C ไมค์ และลำโพง</dd><dd lang="en">No. The case has openings for USB-C, the microphone and the speaker.</dd></div>
-</dl></div></section>
-
-<section class="buy" id="buy"><div class="wrap">
-<h2 lang="th">พาแกลเลอรี่ออกไปข้างนอก</h2><h2 lang="en">Take your gallery out</h2>
-<p class="sub" lang="th">เรากำลังเตรียมเปิดขาย รายละเอียดราคาและวิธีสั่งซื้อจะประกาศในหน้านี้</p><p class="sub" lang="en">We are getting ready to sell it. The price and how to order will be posted on this page.</p>
-<p class="soon"><span lang="th">เปิดรับสั่งซื้อเร็วๆ นี้</span><span lang="en">Orders open soon</span></p>
-</div></section>
+<section class="end">
+<div class="big" role="img" aria-label="OPEN"><div><img src="img/letter0.webp" alt=""></div><div><img src="img/letter1.webp" alt=""></div><div><img src="img/letter2.webp" alt=""></div><div><img src="img/letter3.webp" alt=""></div></div>
+<footer><p lang="th">© 2026 OpenGallery · xiaozhi.me เป็นบริการของผู้ให้บริการภายนอก</p><p lang="en">© 2026 OpenGallery · xiaozhi.me is a third-party service</p></footer></section>
 </main>
-<footer><div class="wrap"><p lang="th">© 2026 OpenGallery · xiaozhi.me เป็นบริการของผู้ให้บริการภายนอก</p><p lang="en">© 2026 OpenGallery · xiaozhi.me is a third-party service</p></div></footer>
-<script src="demo.js"></script>
+<script src="motion.js?6"></script>
+<script src="demo.js?3"></script>
 </body>
 </html>
