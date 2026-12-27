@@ -16,7 +16,7 @@
 <body>
 <header class="top"><div>
 <a class="brand" href="#top"><img src="img/word.webp" width="2304" height="360" alt="OpenGallery"></a>
-<nav><a href="#keys"><span lang="th">ปุ่ม</span><span lang="en">Buttons</span></a><a href="#ai"><span lang="th">คุยกับ AI</span><span lang="en">AI chat</span></a><a href="#draw"><span lang="th">วาดรูป</span><span lang="en">Draw</span></a><a href="#stand"><span lang="th">หลับและหมุน</span><span lang="en">Sleep and turn</span></a><a href="#reset"><span lang="th">รีเซ็ต</span><span lang="en">Reset</span></a><a href="#help"><span lang="th">แก้ปัญหา</span><span lang="en">Help</span></a></nav>
+<nav><a href="#keys"><span lang="th">ปุ่ม</span><span lang="en">Buttons</span></a><a href="#ai"><span lang="th">คุยกับ AI</span><span lang="en">AI chat</span></a><a href="#draw"><span lang="th">วาดรูป</span><span lang="en">Draw</span></a><a href="#stand"><span lang="th">หลับและหมุน</span><span lang="en">Sleep and turn</span></a><a href="#back"><span lang="th">ขาตั้งและแบต</span><span lang="en">Stand and battery</span></a><a href="#reset"><span lang="th">รีเซ็ต</span><span lang="en">Reset</span></a><a href="#help"><span lang="th">แก้ปัญหา</span><span lang="en">Help</span></a></nav>
 <button id="lang-btn" type="button">EN</button>
 <a class="btn" href="#start"><span lang="th">เริ่มตั้งค่า</span><span lang="en">Set up</span></a>
 </div></header>
@@ -94,6 +94,18 @@
 <div class="row cells two note"><div><h3 lang="th">ใช้แบตเตอรี่</h3><h3 lang="en">On battery</h3><p lang="th">ไม่ได้ใช้งาน 30 วินาทีแล้วหลับ รูปบนจอใหญ่ยังอยู่</p><p lang="en">It sleeps after 30 idle seconds. The large picture stays on.</p></div><div><h3 lang="th">เสียบ USB</h3><h3 lang="en">Plugged into USB</h3><p lang="th">เครื่องไม่หลับตลอดเวลาที่เสียบอยู่</p><p lang="en">It stays awake for as long as it is plugged in.</p></div></div>
 </section>
 
+<section class="try" id="back"><div class="row">
+<div class="dev"><canvas id="rear" width="900" height="900" role="img" aria-label="ด้านหลังกรอบ แสดงการกางขาตั้งและเปิดฝาแบตเตอรี่ / Back of the frame, showing the stand folding and the battery door coming off"></canvas></div>
+<div class="ctl"><h2 lang="th">ขาตั้งและแบตเตอรี่</h2><h2 lang="en">Stand and battery</h2><p lang="th">กดเพื่อดูโมเดลด้านหลังขยับ</p><p lang="en">Press to see the back of the frame move.</p>
+<div class="poses">
+<button class="pose rear" type="button" id="b-leg" aria-pressed="true"><span><b class="off"><span lang="th">กางขาตั้ง</span><span lang="en">Open the stand</span></b><b class="on"><span lang="th">พับขาตั้ง</span><span lang="en">Fold the stand</span></b><span lang="th">ดึงหรือดันที่ปลายขา ขาจะฝืดและค้างตามมุมที่กาง</span><span lang="en">Pull or push the end of the leg. It is stiff and stays where you leave it</span></span></button>
+<button class="pose rear" type="button" id="b-door" aria-pressed="false"><span><b class="off"><span lang="th">เปิดฝาแบตเตอรี่</span><span lang="en">Open the battery door</span></b><b class="on"><span lang="th">ปิดฝาแบตเตอรี่</span><span lang="en">Close the battery door</span></b><span lang="th">ฝายึดด้วยน็อต M3 หนึ่งตัวที่ขอบล่าง</span><span lang="en">One M3 screw at the lower edge holds it</span></span></button>
+</div></div></div>
+<div class="row cells two">
+<div><h3 lang="th">ใช้ขาตั้ง</h3><h3 lang="en">Using the stand</h3><ol class="do"><li><div><span lang="th">จับกรอบไว้ แล้วดึงปลายขาตั้งออกจากร่อง</span><span lang="en">Hold the frame and pull the end of the leg out of its groove</span></div></li><li><div><span lang="th">กางจนสุด กรอบจะเอนหลังเล็กน้อย</span><span lang="en">Open it all the way. The frame leans back slightly</span></div></li><li><div><span lang="th">ตอนเก็บ ดันขากลับจนเรียบกับฝาหลัง</span><span lang="en">To store it, push the leg back until it is flush</span></div></li></ol></div>
+<div><h3 lang="th">เปลี่ยนถ่าน</h3><h3 lang="en">Changing the batteries</h3><ol class="do"><li><div><span lang="th">ถอดสาย USB แล้วไขน็อตที่ขอบล่างของฝาออก</span><span lang="en">Unplug USB and undo the screw at the lower edge of the door</span></div></li><li><div><span lang="th">ยกขอบล่างของฝาขึ้น แล้วดึงฝาลงให้หลุดจากร่องด้านบน</span><span lang="en">Lift the lower edge, then slide the door down out of the slot at the top</span></div></li><li><div><span lang="th">เปลี่ยนถ่าน AA ให้ขั้ว + − ตรงกับที่บอกในราง</span><span lang="en">Fit new AA batteries, matching + and − to the marks in the holder</span></div></li><li><div><span lang="th">สอดขอบบนของฝาเข้าร่องก่อน แล้วไขน็อตกลับพอตึง</span><span lang="en">Slide the top edge into the slot first, then put the screw back until snug</span></div></li></ol></div>
+</div></section>
+
 <section id="reset"><div class="row"><div class="title"><h2 lang="th">เปลี่ยน Wi-Fi หรือรีเซ็ต</h2><h2 lang="en">Change Wi-Fi or reset</h2></div><div class="intro"><div><p lang="th">ทั้งสองแบบใช้ปุ่ม A และต้องยืนยันก่อน ถ้าเปลี่ยนใจ ไม่ต้องกดอะไร เครื่องจะยกเลิกเอง</p><p lang="en">Both use button A and ask you to confirm. If you change your mind, do nothing and it cancels.</p></div></div></div>
 <div class="row cells two">
 <div><h3 lang="th">เปลี่ยน Wi-Fi</h3><h3 lang="en">Change Wi-Fi</h3><ol class="do"><li><div><span lang="th">แตะ A 3 ครั้งติดกัน</span><span lang="en">Tap A 3 times quickly</span></div></li><li><div><span lang="th">ฟังเสียงถามให้จบ</span><span lang="en">Listen until the question ends</span></div></li><li><div><span lang="th">แตะ A 1 ครั้งเพื่อยืนยัน</span><span lang="en">Tap A once to confirm</span></div></li></ol><p lang="th">รูปและการผูกบัญชียังอยู่</p><p lang="en">Your pictures and account link stay.</p></div>
@@ -131,5 +143,6 @@
 <script src="bot.js"></script>
 <script src="motion.js"></script>
 <script src="demo.js"></script>
+<script src="rear.js"></script>
 </body>
 </html>

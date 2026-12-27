@@ -65,3 +65,8 @@
 .talk figcaption [lang=th]{display:none}
 @media(max-width:900px){.pic .pick{align-items:stretch}.pic .pick span{align-self:center}}
 [hidden]{display:none!important}
+/* back of the frame */
+#rear{width:min(100%,600px)}.rear .on,.rear[aria-pressed=true] .off{display:none}.rear[aria-pressed=true] .on{display:block}
+.rear::after{content:"";flex:none;order:-1;width:46px;height:46px;border:2px solid var(--ink);background:var(--paper)}
+.rear[aria-pressed=true]::after{background:linear-gradient(var(--red),var(--red)) 50%/22px 22px no-repeat var(--paper)}
+@media(max-width:1200px) and (min-width:901px){.top nav{gap:14px;font-size:.86rem}.top>div{gap:18px}}
